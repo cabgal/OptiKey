@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard>
+  <Name>Yes / No - No selected</Name>
+  <HideFromKeyboardMenu>True</HideFromKeyboardMenu>
+  <WindowState>Maximised</WindowState>
+  <PersistNewState>False</PersistNewState>
+  <ShowOutputPanel>False</ShowOutputPanel>
+  <BackgroundColor>#101820</BackgroundColor>
+  <BorderColor>#101820</BorderColor>
+  <BorderThickness>0</BorderThickness>
+  <Grid><Rows>10</Rows><Cols>12</Cols></Grid>
+  <Content>
+    <!-- Full-screen answer. No command: it does not speak or select again.
+         YesNo.xml returns to the question page automatically after its Wait. -->
+    <DynamicKey Row="0" Col="0" Width="12" Height="10"
+                BackgroundColor="#842E38" KeyDisabledBackground="#842E38"
+                ForegroundColor="#FFFFFF" KeyDisabledForeground="#FFFFFF" KeyDisabledOpacity="1"
+                BorderColor="#E6A0A8" BorderThickness="2" Margin="10" CornerRadius="18"
+                SharedSizeGroup="Answer" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
+      <Label>NO</Label>
+    </DynamicKey>
+  </Content>
+</Keyboard>

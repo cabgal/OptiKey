@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OptiKey Pro Classic 3.2.5. Keep the three XML files together. -->
+<Keyboard>
+  <Name>Yes / No - Start here</Name>
+  <HideFromKeyboardMenu>False</HideFromKeyboardMenu>
+  <WindowState>Maximised</WindowState>
+  <PersistNewState>False</PersistNewState>
+  <ShowOutputPanel>False</ShowOutputPanel>
+  <BackgroundColor>#101820</BackgroundColor>
+  <BorderColor>#101820</BorderColor>
+  <BorderThickness>0</BorderThickness>
+  <Grid><Rows>10</Rows><Cols>12</Cols></Grid>
+  <Content>
+    <!-- 200 ms lock-on + 1000 ms completion: roughly 1.2 seconds to select.
+         LockDownAttemptTimeout controls expiry after gaze moves to another area;
+         it does NOT guarantee cancellation on tracker signal loss. -->
+    <DynamicKey Row="2" Col="1" Width="4" Height="5"
+                BackgroundColor="#145A43" ForegroundColor="#FFFFFF"
+                KeyDownBackground="#257A5C" KeyDownForeground="#FFFFFF"
+                BorderColor="#80C6AD" BorderThickness="2" Margin="10" CornerRadius="18"
+                LockOnTime="200" CompletionTimes="1000" LockDownAttemptTimeout="100"
+                SharedSizeGroup="Answers" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
+      <Label>SÌ</Label>
+      <Action>ConversationConfirmYes</Action>
+      <ChangeKeyboard BackReturnsHere="false">YesNo-Yes.xml</ChangeKeyboard>
+      <Wait>2000</Wait>
+      <ChangeKeyboard BackReturnsHere="false">YesNo.xml</ChangeKeyboard>
+    </DynamicKey>
+    <DynamicKey Row="2" Col="7" Width="4" Height="5"
+                BackgroundColor="#842E38" ForegroundColor="#FFFFFF"
+                KeyDownBackground="#A3434E" KeyDownForeground="#FFFFFF"
+                BorderColor="#E6A0A8" BorderThickness="2" Margin="10" CornerRadius="18"
+                LockOnTime="200" CompletionTimes="1000" LockDownAttemptTimeout="100"
+                SharedSizeGroup="Answers" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
+      <Label>NO</Label>
+      <Action>ConversationConfirmNo</Action>
+      <ChangeKeyboard BackReturnsHere="false">YesNo-No.xml</ChangeKeyboard>
+      <Wait>3000</Wait>
+      <ChangeKeyboard BackReturnsHere="false">YesNo.xml</ChangeKeyboard>
+    </DynamicKey>
+    <DynamicKey Row="9" Col="10" Width="2" Height="1"
+                BackgroundColor="#26333E" ForegroundColor="#FFFFFF" Margin="6"
+                LockOnTime="300" CompletionTimes="1800" LockDownAttemptTimeout="100"
+                SharedSizeGroup="Menu" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
+      <Label>Menu</Label>
+      <ChangeKeyboard BackReturnsHere="true">Menu</ChangeKeyboard>
+    </DynamicKey>
+  </Content>
+</Keyboard>
