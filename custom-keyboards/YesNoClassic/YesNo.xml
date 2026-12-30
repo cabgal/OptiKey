@@ -3,8 +3,8 @@
 <Keyboard>
   <Name>Yes / No - Start here</Name>
   <HideFromKeyboardMenu>False</HideFromKeyboardMenu>
-  <WindowState>Maximised</WindowState>
-  <PersistNewState>False</PersistNewState>
+  <WindowState>Fullscreen</WindowState>
+  <PersistNewState>True</PersistNewState>
   <ShowOutputPanel>False</ShowOutputPanel>
   <BackgroundColor>#101820</BackgroundColor>
   <BorderColor>#101820</BorderColor>
