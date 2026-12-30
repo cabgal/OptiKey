@@ -514,6 +514,7 @@
     <Compile Include="UI\Controls\ToastNotificationPopup.cs" />
     <Compile Include="UI\Controls\MagnifyPopup.cs" />
     <Compile Include="UI\Controls\CursorPopup.cs" />
+    <Compile Include="UI\Controls\GazePointer.cs" />
     <Compile Include="UI\Controls\PointVisualiser.cs" />
     <Compile Include="UI\Controls\ProgressIndicator.cs" />
     <Compile Include="UI\Controls\QuestionText.cs" />

@@ -50,6 +50,9 @@ Copyright (c) 2022 OPTIKEY LTD (UK company number 11854839) - All Rights Reserve
                                                        Converter={StaticResource BooleanToVisibilityConverter}, Mode=OneWay}"
                                   PointsToDisplay="{Binding SelectionResultPoints, Mode=OneWay}" />
 
+        <controls:GazePointer IsHitTestVisible="False"
+                              CurrentPosition="{Binding CurrentPositionPoint, Mode=OneWay}" />
+
         <TextBlock Text="{Binding ApplicationAndSystemInfo}" 
                    Foreground="{DynamicResource DebugTextForegroundBrush}"
                    Visibility="{Binding Source={x:Static properties:Settings.Default}, Path=Debug, 
